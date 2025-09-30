@@ -1,0 +1,83 @@
+:root {
+  --background: rgba(242, 248, 238, 1);
+  --primary: rgba(71, 177, 0, 1);
+  --secondary: rgba(255, 149, 0, 1);
+}
+
+html,
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  background: var(--background);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 24px auto;
+  padding: 24px;
+  width: 100%;
+  max-width: 420px;
+}
+
+input[type='number'] {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--primary);
+  outline: 0px;
+}
+
+input[type='number']:focus {
+  outline: 1px solid var(--primary);
+}
+
+button {
+  color: var(--secondary);
+  font-weight: bold;
+  background: white;
+  border: none;
+  cursor: pointer;
+  padding: 12px;
+  border: 1px solid var(--secondary);
+  border-radius: 12px;
+  margin: 12px auto;
+  width: 200px;
+}
+
+button:hover {
+  outline: 1px solid var(--secondary);
+}
+
+button:disabled {
+	opacity: 0.5;
+	pointer-events: none;
+	cursor: default;
+}
+
+a.help {
+  align-self: flex-end;
+  margin: 0;
+}
+
+.prompt {
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.help {
+  font-size: 12px;
+  font-family: sans-serif;
+  text-align: center;
+	margin: 0 0 12px;
+}
+
+#result {
+	font-size: 24;
+	font-weight: bold;
+	color: var(--primary)
+	text-align: center;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang='en' dir='ltr'>
+
+<head>
+	<meta charset='utf-8'>
+	<meta http-equiv='X-UA-Compatible' content='IE=edge' />
+	<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+	<title>EI Calculator</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<div class="container">
+		<p class="prompt">Enter the information from your claim</p>
+		<p class="help">You can find your latest claim in your My Service Canada Account</p>
+		<input type="number" name="total-earnings" placeholder="Total Insurable Earnings" />
+		<input type="number" name="best-weeks" placeholder="Best Weeks" />
+		<a class="help" href="https://srv129.services.gc.ca/eiregions/eng/rates_cur.aspx"
+			target="_blank">best weeks
+			table</a>
+		<div id="weekly-average" class="help"></div>
+		<div id="threshold" class="help"></div>
+		<input type="number" name="benefit-rate" placeholder="Weekly Benefit Rate" />
+		<button id="save">Save these settings</button>
+		<div id="maximum" class="help"></div>
+		<p class="prompt">Enter the amount that you are claiming for the week</p>
+		<input type="number" name="declared-earnings" placeholder="Declared Earnings" />
+		<button id="calculate-gross">Go</button>
+
+		<div id="result"></div>
+	</div>
+	<script src="calculate.js" charset="utf-8"></script>
+</body>
+
+</html>
